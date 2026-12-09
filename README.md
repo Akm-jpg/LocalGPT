@@ -63,7 +63,7 @@ Other Ollama models may require configuration changes and additional resources.
 4. Run:
 
 ```text
-Install-LocalGPT.bat
+Start-LocalGPT.bat
 ```
 
 5. Follow the installation instructions.
