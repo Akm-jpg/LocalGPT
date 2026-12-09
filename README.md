@@ -208,7 +208,6 @@ LocalGPT/
 ├── app.py
 ├── requirements.txt
 ├── README.md
-├── Install-LocalGPT.bat
 ├── Start-LocalGPT.bat
 │
 ├── templates/
