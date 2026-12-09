@@ -31,7 +31,7 @@ Run an AI model directly on your computer and interact with it through a clean, 
 | Python | Application backend |
 | Flask | Local web server |
 | Ollama | Local AI runtime |
-| Llama 3.2 3B | Default AI model |
+| qwen3.5:4b | Default AI model |
 | HTML, CSS, JavaScript | User interface |
 | PyInstaller | Windows executable generation |
 
@@ -46,7 +46,7 @@ Run an AI model directly on your computer and interact with it through a clean, 
 The default model is:
 
 ```text
-llama3.2:3b
+qwen3.5:4b
 ```
 
 Other Ollama models may require configuration changes and additional resources.
