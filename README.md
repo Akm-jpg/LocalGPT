@@ -101,7 +101,7 @@ Install dependencies:
 Download the default model:
 
 ```powershell
-ollama pull llama3.2:3b
+ollama pull qwen3.5:4b
 ```
 
 Start the application:
